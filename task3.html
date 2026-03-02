@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Three Navbars</title>
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+}
+
+
+.navbar{
+  padding:12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.navbar a{
+  text-decoration:none;
+  margin-right:15px;
+  font-size:18px;
+}
+
+.search input{
+  padding:5px;
+}
+
+.search button{
+  padding:5px 10px;
+  cursor:pointer;
+}
+
+
+.gray{
+  background:#0f1113;
+}
+.gray a{
+  color:white;
+}
+
+
+.blue{
+  background:#0d6efd;
+}
+.blue a{
+  color:white;
+}
+
+
+.light{
+  background:#f8f9fa;
+}
+.light a{
+  color:black;
+}
+</style>
+</head>
+<body>
+
+
+<div class="navbar gray">
+  <div>
+    <a href="#">Brand</a>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Products</a>
+  </div>
+  <div class="search">
+    <input type="text" placeholder="Search">
+    <button>Search</button>
+  </div>
+</div>
+
+
+<div class="navbar blue">
+  <div>
+    <a href="#">Brand</a>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Products</a>
+  </div>
+  <div class="search">
+    <input type="text" placeholder="Search">
+    <button>Search</button>
+  </div>
+</div>
+
+
+<div class="navbar light">
+  <div>
+    <a href="#">Brand</a>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Products</a>
+  </div>
+  <div class="search">
+    <input type="text" placeholder="Search">
+    <button>Search</button>
+  </div>
+</div>
+
+</body>
+</html>
